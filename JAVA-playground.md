@@ -16,4 +16,3 @@
 3. ctrl + alt + 아래/위 화살표 : 한 줄 복사
 4. alt + 아래/위 화살표 : 한 줄 이동
 5. Sysout + ctrl + space : System.out.println();
-6. 
